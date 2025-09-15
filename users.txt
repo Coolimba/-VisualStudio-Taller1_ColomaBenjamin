@@ -1,0 +1,7 @@
+id,username,email,password
+1,ProfesorJirafale,sujetopulento@gmail.com,contraseñ4muysegura_2
+2,Vicente,vicente@gmail.com,123453,Benja,benja@gmail.com,12345
+3,Benja,wewqew@gmail.com,12345
+4,Juan,,!Q123
+5,pedro,,!Q1234
+6,benjamin,,B33-
